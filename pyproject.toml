@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "camp-battery"
+version = "1.0.0"
+description = "Battery run time calculator for camping"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "aktyviam.lt", email = "info@aktyviam.lt" }]
+
+[project.urls]
+Homepage = "https://aktyviam.lt/"
+Source = "https://github.com/ello-lithuania/camp-battery"
+
+[project.scripts]
+camp-battery = "camp_battery.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

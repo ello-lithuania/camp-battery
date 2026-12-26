@@ -1,0 +1,28 @@
+name: camp-battery
+base: core24
+version: '1.0.0'
+summary: Battery run time calculator for camping
+description: |
+  Works out how many days a battery or power station lasts at a campsite.
+  List your appliances with their power and hours a day, and add a solar panel
+  if you have one. Inverter losses and the usable share of the battery are
+  taken into account.
+
+  The result is an estimate for planning. The tool works offline and needs no
+  permissions. Made by aktyviam.lt, a Lithuanian shop for outdoor leisure.
+website: https://aktyviam.lt/
+source-code: https://github.com/ello-lithuania/camp-battery
+issues: https://github.com/ello-lithuania/camp-battery/issues
+contact: info@aktyviam.lt
+license: MIT
+grade: stable
+confinement: strict
+
+apps:
+  camp-battery:
+    command: bin/camp-battery
+
+parts:
+  camp-battery:
+    plugin: python
+    source: .

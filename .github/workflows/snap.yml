@@ -1,0 +1,28 @@
+name: Test and build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  snap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: PYTHONPATH=src python3 tests/test_all.py
+      - uses: snapcore/action-build@v1
+        id: build
+      - name: Install and run the snap
+        run: |
+          sudo snap install --dangerous "${{ steps.build.outputs.snap }}"
+          camp-battery 100 --load fridge:45:10 --load light:5:4:2
+          camp-battery 500 --wh --load fridge:45:10 --solar 100 --sun 4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: camp-battery-snap
+          path: ${{ steps.build.outputs.snap }}
