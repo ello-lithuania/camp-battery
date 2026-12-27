@@ -25,4 +25,19 @@ The result is an estimate. Cold, battery age and real sunshine change it.
 
 From source: `pip install .` (Python 3.9 or newer, no dependencies). A snap recipe is in `snap/`.
 
+## D library
+
+The same calculations for D programs: `dub add camp-battery`.
+
+```d
+import camp_battery;
+import std.stdio;
+
+void main()
+{
+    auto p = plan(batteryWh(100, 12), [Load("fridge", 45, 10), Load("light", 5, 4, 2)]);
+    writefln("%.0f Wh a day, %.1f days", p.usedWh, p.days.get);
+}
+```
+
 Made by [aktyviam.lt](https://aktyviam.lt/), a Lithuanian shop for sports, camping and outdoor leisure. MIT licence.
