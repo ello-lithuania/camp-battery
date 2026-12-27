@@ -40,4 +40,8 @@ void main()
 }
 ```
 
+## Rust library
+
+The same calculations for Rust programs are in [`rust/`](rust/).
+
 Made by [aktyviam.lt](https://aktyviam.lt/), a Lithuanian shop for sports, camping and outdoor leisure. MIT licence.

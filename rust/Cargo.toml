@@ -1,0 +1,14 @@
+[package]
+name = "camp-battery"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.65"
+description = "How long a battery runs camping gear: lights, a cool box, a phone"
+homepage = "https://aktyviam.lt/"
+repository = "https://github.com/ello-lithuania/camp-battery"
+documentation = "https://docs.rs/camp-battery"
+license = "MIT"
+readme = "README.md"
+keywords = ["camping", "battery", "power", "energy", "solar"]
+categories = ["mathematics"]
+authors = ["aktyviam.lt"]

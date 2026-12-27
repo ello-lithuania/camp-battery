@@ -10,3 +10,5 @@ dub.selections.json
 *.exe
 *.pdb
 camp-battery-test-*
+/rust/target/
+/rust/Cargo.lock
