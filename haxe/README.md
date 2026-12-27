@@ -18,4 +18,4 @@ Inputs that make no sense throw a `haxe.Exception` instead of giving a wrong num
 
 Source: https://github.com/ello-lithuania/camp-battery
 
-Made by [aktyviam.lt](https://aktyviam.lt/), a Lithuanian shop for sports, camping and outdoor leisure. MIT licence.
+Made by [aktyviam.lt](https://aktyviam.lt/), a Lithuanian shop for sports, camping and outdoor leisure, including [car fridges](https://aktyviam.lt/produkto-kategorija/automobiliniai-saldytuvai/) (in Lithuanian). MIT licence.
