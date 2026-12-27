@@ -1,0 +1,10 @@
+site_name: Camp battery guide
+site_description: How to work out how long a battery or power station lasts at a campsite
+site_url: https://camp-battery.readthedocs.io/en/latest/
+repo_url: https://github.com/ello-lithuania/camp-battery
+theme: readthedocs
+exclude_docs: requirements.txt
+nav:
+  - Overview: index.md
+  - Planning a trip: guide.md
+  - Python library: library.md
