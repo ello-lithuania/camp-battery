@@ -1,0 +1,20 @@
+{
+	"name": "camp-battery",
+	"url": "https://aktyviam.lt/",
+	"license": "MIT",
+	"tags": [
+		"camping",
+		"battery",
+		"energy",
+		"calculator",
+		"cross"
+	],
+	"description": "How long a battery runs camping gear: lights, a cool box, a phone. No dependencies.",
+	"version": "1.0.0",
+	"classPath": "src/",
+	"releasenote": "First version.",
+	"contributors": [
+		"ellolt"
+	],
+	"dependencies": {}
+}
