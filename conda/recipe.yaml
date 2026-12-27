@@ -1,0 +1,49 @@
+context:
+  version: "1.0.0"
+
+package:
+  name: camp-battery
+  version: ${{ version }}
+
+source:
+  path: ..
+
+build:
+  number: 0
+  noarch: python
+  script: python -m pip install . --no-deps --no-build-isolation -vv
+  python:
+    entry_points:
+      - camp-battery = camp_battery.cli:main
+
+requirements:
+  host:
+    - python >=3.9
+    - pip
+    - setuptools >=61
+  run:
+    - python >=3.9
+
+tests:
+  - python:
+      imports:
+        - camp_battery
+        - camp_battery.cli
+  - script:
+      - camp-battery --help
+      - python tests/test_all.py
+    files:
+      source:
+        - tests/
+
+about:
+  homepage: https://aktyviam.lt/
+  repository: https://github.com/ello-lithuania/camp-battery
+  documentation: https://github.com/ello-lithuania/camp-battery#readme
+  license: MIT
+  license_file: LICENSE
+  summary: Work out how many days a battery lasts at a campsite
+  description: |
+    Works out how many days a battery or power station lasts at a campsite from the devices used, with or without a solar panel, as a Python library and a command.
+
+    Made by [aktyviam.lt](https://aktyviam.lt/), a Lithuanian shop for sports, camping and outdoor leisure, including [car fridges](https://aktyviam.lt/produkto-kategorija/automobiliniai-saldytuvai/) (in Lithuanian).
