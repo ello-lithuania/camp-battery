@@ -12,3 +12,5 @@ dub.selections.json
 camp-battery-test-*
 /rust/target/
 /rust/Cargo.lock
+/clojure/target/
+/clojure/.cpcache/
