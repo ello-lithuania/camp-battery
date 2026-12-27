@@ -4,9 +4,9 @@
     <id>camp-battery</id>
     <version>1.0.0</version>
     <title>Camp Battery (battery run time for camping)</title>
-    <authors>aktyviam.lt</authors>
+    <authors>ello-lithuania</authors>
     <owners>ello-lithuania</owners>
-    <projectUrl>https://aktyviam.lt/</projectUrl>
+    <projectUrl>https://github.com/ello-lithuania/camp-battery</projectUrl>
     <projectSourceUrl>https://github.com/ello-lithuania/camp-battery</projectSourceUrl>
     <packageSourceUrl>https://github.com/ello-lithuania/camp-battery/tree/main/chocolatey</packageSourceUrl>
     <docsUrl>https://github.com/ello-lithuania/camp-battery#readme</docsUrl>
@@ -23,7 +23,7 @@
 
 The result is an estimate. Cold, battery age and real sunshine change it.
 
-The tool needs no network access. Made by [aktyviam.lt](https://aktyviam.lt/), a Lithuanian shop for sports, camping and outdoor leisure. MIT licence.</description>
+The tool needs no network access. MIT licence.</description>
     <releaseNotes>https://github.com/ello-lithuania/camp-battery/releases</releaseNotes>
   </metadata>
   <files>
