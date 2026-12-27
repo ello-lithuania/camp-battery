@@ -1,0 +1,5 @@
+camp-battery >> Battery run time for camping
+Energy calculations
+ battery_wh
+ daily_use
+ days_of_power

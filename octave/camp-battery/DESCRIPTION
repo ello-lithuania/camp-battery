@@ -1,0 +1,13 @@
+Name: camp-battery
+Version: 1.0.0
+Date: 2026-12-27
+Author: Justas Arbatauskis
+Maintainer: Justas Arbatauskis (https://aktyviam.lt/)
+Title: Battery run time for camping
+Description: Work out how much energy a camping battery holds, how much a cool box,
+ lights and chargers use in a day, and how many days the battery lasts with
+ or without a solar panel.
+Categories: Units
+License: MIT
+Url: https://aktyviam.lt/
+Depends: octave (>= 7.1.0)
