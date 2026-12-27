@@ -1,6 +1,6 @@
 [package]
 name = "ello-lithuania/camp-battery"
-version = "1.0.0"
+version = "1.0.1"
 description = "How many days a battery lasts at a campsite"
 license = "MIT"
 license-file = "LICENSE"

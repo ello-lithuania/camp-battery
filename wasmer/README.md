@@ -31,4 +31,4 @@ The tool is a few plain Python files that run on the `python/python` package. It
 
 Source: https://github.com/ello-lithuania/camp-battery
 
-Made for aktyviam.lt, a Lithuanian shop for camping and outdoor gear.
+Made for [aktyviam.lt](https://aktyviam.lt/), a Lithuanian shop for camping and outdoor gear.
