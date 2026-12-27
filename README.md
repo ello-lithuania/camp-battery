@@ -55,6 +55,10 @@ void main()
 
 The same calculations for Rust programs are in [`rust/`](rust/).
 
+## Java library
+
+The same calculations for Java programs are in [`java/`](java/).
+
 ## Windows program
 
 `choco install camp-battery` once the package is approved, or the zip from the [releases](https://github.com/ello-lithuania/camp-battery/releases). The source is in [`chocolatey/`](chocolatey/).
