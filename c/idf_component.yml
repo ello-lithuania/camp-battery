@@ -1,0 +1,20 @@
+version: "1.0.0"
+description: "How many days a camping or van battery lasts with a fridge, lights and other loads. Plain C99, no allocations."
+url: https://aktyviam.lt/
+repository: https://github.com/ello-lithuania/camp-battery.git
+repository_info:
+  path: c
+issues: https://github.com/ello-lithuania/camp-battery/issues
+license: MIT
+tags:
+  - battery
+  - camping
+  - energy
+  - solar
+dependencies:
+  idf: ">=5.0"
+files:
+  exclude:
+    - "test/**/*"
+examples:
+  - path: ./examples/basic
