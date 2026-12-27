@@ -131,7 +131,7 @@ pub fn plan(
         rows,
         used_wh,
         net_wh,
-        days: (net_wh > 0.0).then(|| capacity_wh / net_wh),
+        days: (net_wh > 0.0).then_some(capacity_wh / net_wh),
     })
 }
 
