@@ -1,0 +1,16 @@
+Package: campbattery
+Type: Package
+Title: Battery Planning for Camping
+Version: 1.0.0
+Authors@R: c(
+    person("Justas", "Arbatauskis", email = "info@aktyviam.lt", role = c("aut", "cre")),
+    person("Aktyviam.lt", role = "cph"))
+Description: Works out how much energy a battery really gives, how much a camping
+    fridge, lights and chargers use in a day and for how many days the
+    battery lasts, with or without a solar panel. Made for the camping
+    gear shop <https://aktyviam.lt/>.
+License: MIT + file LICENSE
+URL: https://aktyviam.lt/, https://github.com/ello-lithuania/camp-battery
+BugReports: https://github.com/ello-lithuania/camp-battery/issues
+Encoding: UTF-8
+Language: en-GB

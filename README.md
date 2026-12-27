@@ -25,6 +25,17 @@ The result is an estimate. Cold, battery age and real sunshine change it.
 
 From source: `pip install .` (Python 3.9 or newer, no dependencies). A snap recipe is in `snap/`.
 
+## R package
+
+```r
+install.packages("campbattery", repos = c("https://ello-lithuania.r-universe.dev", "https://cloud.r-project.org"))
+library(campbattery)
+capacity <- battery_wh(100, 12, usable = 80)        # 960 Wh
+use <- daily_use(c(45, 5), c(8, 4), c(1, 2))        # fridge and two lights
+days_of_power(capacity, use)                        # 2.4 days
+days_of_power(capacity, use, solar_wh = 160)        # 4 days
+```
+
 ## D library
 
 The same calculations for D programs: `dub add camp-battery`.
