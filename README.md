@@ -55,4 +55,8 @@ void main()
 
 The same calculations for Rust programs are in [`rust/`](rust/).
 
+## Windows program
+
+`choco install camp-battery` once the package is approved, or the zip from the [releases](https://github.com/ello-lithuania/camp-battery/releases). The source is in [`chocolatey/`](chocolatey/).
+
 Made by [aktyviam.lt](https://aktyviam.lt/), a Lithuanian shop for sports, camping and outdoor leisure. MIT licence.

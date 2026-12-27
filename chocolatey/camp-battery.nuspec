@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>camp-battery</id>
+    <version>1.0.0</version>
+    <title>Camp Battery (battery run time for camping)</title>
+    <authors>aktyviam.lt</authors>
+    <owners>ello-lithuania</owners>
+    <projectUrl>https://aktyviam.lt/</projectUrl>
+    <projectSourceUrl>https://github.com/ello-lithuania/camp-battery</projectSourceUrl>
+    <packageSourceUrl>https://github.com/ello-lithuania/camp-battery/tree/main/chocolatey</packageSourceUrl>
+    <docsUrl>https://github.com/ello-lithuania/camp-battery#readme</docsUrl>
+    <bugTrackerUrl>https://github.com/ello-lithuania/camp-battery/issues</bugTrackerUrl>
+    <licenseUrl>https://github.com/ello-lithuania/camp-battery/blob/main/LICENSE</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <tags>camping battery power-station solar calculator cli</tags>
+    <summary>Works out how many days a battery or power station lasts at a campsite.</summary>
+    <description>Small offline command line tool that works out how many days a battery or power station lasts at a campsite.
+
+- `camp-battery 100 --load fridge:45:10 --load light:5:4:2` - a 100 Ah battery, a fridge and two lights
+- `camp-battery 1000 --wh --load laptop:60:3 --efficiency 85` - a power station with inverter losses
+- `camp-battery 100 --load fridge:45:10 --solar 100 --sun 4` - with a solar panel
+
+The result is an estimate. Cold, battery age and real sunshine change it.
+
+The tool needs no network access. Made by [aktyviam.lt](https://aktyviam.lt/), a Lithuanian shop for sports, camping and outdoor leisure. MIT licence.</description>
+    <releaseNotes>https://github.com/ello-lithuania/camp-battery/releases</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

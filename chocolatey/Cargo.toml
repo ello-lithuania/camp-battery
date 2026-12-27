@@ -1,0 +1,19 @@
+[package]
+name = "camp-battery-cli"
+version = "1.0.0"
+edition = "2021"
+publish = false
+description = "Works out how many days a battery or power station lasts at a campsite."
+license = "MIT"
+repository = "https://github.com/ello-lithuania/camp-battery"
+
+[[bin]]
+name = "camp-battery"
+path = "src/main.rs"
+
+[dependencies]
+camp-battery = { path = "../rust" }
+
+[profile.release]
+strip = true
+lto = true
